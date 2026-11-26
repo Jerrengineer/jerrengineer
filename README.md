@@ -1,3 +1,9 @@
+
+<p align="center">
+  <img src="./jerry_nuriansyah_github_banner.png" width="100%" alt="Jerry Nuriansyah Banner">
+</p>
+
+
 <h1>Hi I'm Jerry Nuriansyah</h1>
 
 <p>
