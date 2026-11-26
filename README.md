@@ -1,5 +1,5 @@
 <h1>Hi I'm Jerry Nuriansyah</h1>
-
+https://img.shields.io/badge/Academia-41454A?style=for-the-badge&logo=academia&logoColor=white
 <p>
   <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=4000&color=0E75B6&vCenter=true&width=600&lines=Web+Devlopment;HTML+CSS+Javascript+React+%7C+Next.js+Enthusiast;Building+Modern+Web+Experiences;Always+Learning+New+Things" />
 </p>
