@@ -11,7 +11,7 @@
 </p>
 
 <h3>
-Web Devlopment • Building clean and modern web experiences
+Full stack developer • Building clean and modern web experiences
 </h3>
 
 <p>
@@ -23,7 +23,7 @@ Web Devlopment • Building clean and modern web experiences
 <h2> About Me</h2>
 
 <p>
-I am a passionate frontend developer from Indonesia who loves building modern, responsive, and user-friendly web applications.  
+I am a passionate full stack developer from Indonesia who loves building modern, responsive, and user-friendly web applications.  
 Currently focusing on React, Next.js, and improving my full-stack development skills.
 </p>
 
