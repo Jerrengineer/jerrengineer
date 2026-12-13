@@ -1,86 +1,67 @@
-# Hi, I'm Jerry Nuriansyah 👋
 
-### Web Developer | Building Modern & Practical Web Applications
+<h1>Hi I'm Jerry Nuriansyah</h1>
 
-I'm a developer from Indonesia passionate about building clean, responsive, and user-friendly web applications. I enjoy turning ideas into functional digital solutions while continuously improving my development skills.
+<p>
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=4000&color=0E75B6&vCenter=true&width=600&lines=Web+Devlopment;HTML+CSS+Javascript+React+%7C+Next.js+Enthusiast;Building+Modern+Web+Experiences;Always+Learning+New+Things" />
+</p>
 
-Currently, I'm focused on modern frontend development, full-stack fundamentals, and creating practical applications that solve real-world problems.
+<h3>
+Full stack developer • Building clean and modern web experiences
+</h3>
 
-\<p align="left">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&vCenter=true&width=500&lines=Web+Development;Frontend+%26+Full-Stack+Development;Building+Modern+Web+Experiences;Learning%2C+Building%2C+Improving](https://readme-typing-svg.herokuapp.com?font=Inter\&weight=500\&size=20\&duration=3000\&pause=1000\&color=3B82F6\&vCenter=true\&width=500\&lines=Web+Development;Frontend+%26+Full-Stack+Development;Building+Modern+Web+Experiences;Learning%2C+Building%2C+Improving)." alt="Typing SVG" /> \</p>
-
-\<p align="left">   \<img src="[https://komarev.com/ghpvc/?username=jerrengineer&label=Profile%20Views&color=3B82F6&style=flat](https://komarev.com/ghpvc/?username=jerrengineer\&label=Profile%20Views\&color=3B82F6\&style=flat)" alt="Profile Views" /> \</p>
-
----
-
-## About Me
-
-- 🌏 Based in Indonesia.
-- 💻 Interested in Web Development and Software Engineering.
-- ⚛️ Exploring React, Next.js, and modern frontend technologies.
-- 🛠️ Building practical web applications and management systems.
-- 📚 Continuously learning and improving my programming skills.
-- 🎯 Focused on writing clean code and creating meaningful user experiences.
+<p>
+  <img src="https://komarev.com/ghpvc/?username=jerrengineer&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
 
 ---
 
-## Featured Projects
+<h2> About Me</h2>
 
-| Project                            | Description                                                                                            | Technologies                     |
-| :--------------------------------- | :----------------------------------------------------------------------------------------------------- | :------------------------------- |
-| **KasirKu Offline**                | An offline-first cashier application with local data storage, transaction management, and JSON backup. | JavaScript, IndexedDB, Capacitor |
-| **Doctor's Gym Management System** | A web-based gym membership and administration management system.                                       | PHP, MySQL, JavaScript           |
-| **Developer Portfolio**            | A personal portfolio showcasing projects, skills, and professional development.                        | React, Vite, Tailwind CSS        |
-
----
-
-## Tech Stack
-
-**Frontend Development**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap)" alt="Frontend Technologies" />
-\</p>
-
-**Backend & Database**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,php,laravel,codeigniter,mysql,mongodb,postgres](https://skillicons.dev/icons?i=nodejs,php,laravel,codeigniter,mysql,mongodb,postgres)" alt="Backend Technologies" />
-\</p>
-
-**Programming Languages & Tools**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,cpp,git,github,figma,vscode](https://skillicons.dev/icons?i=python,java,cpp,git,github,figma,vscode)" alt="Programming Languages and Tools" />
-\</p>
+<p>
+I am a passionate full stack developer from Indonesia who loves building modern, responsive, and user-friendly web applications.  
+Currently focusing on React, Next.js, and improving my full-stack development skills.
+</p>
 
 ---
 
-## GitHub Analytics
+<h2>🌐 Connect with Me</h2>
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=jerrengineer&show_icons=true&theme=transparent&hide_border=true&title_color=3B82F6&icon_color=3B82F6&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=jerrengineer\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=3B82F6\&icon_color=3B82F6\&include_all_commits=true)" alt="GitHub Statistics" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jerrengineer&layout=compact&theme=transparent&hide_border=true&title_color=3B82F6](https://github-readme-stats.vercel.app/api/top-langs/?username=jerrengineer\&layout=compact\&theme=transparent\&hide_border=true\&title_color=3B82F6)" alt="Top Languages" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=jerrengineer&theme=transparent&hide_border=true&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6](https://github-readme-streak-stats.herokuapp.com/?user=jerrengineer\&theme=transparent\&hide_border=true\&ring=3B82F6\&fire=3B82F6\&currStreakLabel=3B82F6)" alt="GitHub Contribution Streak" />
-\</p>
+<p>
+<a href="https://linkedin.com/in/jerry-nur-riansyah-134827325" target="_blank">
+  <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+</a>
+</p>
 
 ---
 
-## Let's Connect
+<h2>💻 Tech Stack</h2>
 
-\<p align="left">
-&#x20; \<a href="[https://linkedin.com/in/jerry-nur-riansyah-134827325](https://linkedin.com/in/jerry-nur-riansyah-134827325)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/jerrengineer](https://github.com/jerrengineer)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap" />
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,php,laravel,codeigniter,mysql,mongodb,postgres" />
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,nginx,figma,blender" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Building, learning, and improving — one project at a time."\</i>
-\</p>
+<h2>📊 GitHub Analytics</h2>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=jerrengineer&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=jerrengineer&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jerrengineer&theme=tokyonight&hide_border=true" />
+</p>
+
+---
